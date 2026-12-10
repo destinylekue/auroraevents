@@ -1,0 +1,457 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aurora Events | Event Planning & Decoration</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#home" class="logo">Aurora<span>Events</span></a>
+        <button class="nav-toggle" id="navToggle" aria-label="Open menu">
+          &#9776;
+        </button>
+        <nav>
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#testimonials">Reviews</a></li>
+            <li><a href="bookings.html">My Bookings</a></li>
+            <li><a href="#contact" class="btn btn-small">Book Now</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <section class="hero" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Event Planning &amp; Decoration</p>
+        <h1>We turn your celebrations into unforgettable memories</h1>
+        <p class="hero-text">
+          From elegant weddings to lively birthdays and polished corporate
+          events, Aurora Events handles every detail so you can enjoy the
+          moment.
+        </p>
+        <div class="hero-buttons">
+          <a href="#packages" class="btn">View Packages</a>
+          <a href="#gallery" class="btn btn-outline">See Our Work</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="about container">
+      <div class="about-text">
+        <h2>About Us</h2>
+        <p>
+          Founded in 2014, Aurora Events is a full-service event planning and
+          decoration company. Our team of planners, decorators and coordinators
+          has delivered over 500 events, each one designed around our clients'
+          vision, budget and style.
+        </p>
+        <p>
+          Whether you're dreaming of a fairy-tale wedding or a corporate gala,
+          we bring creativity, organisation and care to every celebration.
+        </p>
+      </div>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-number">10+</span><span>Years of Experience</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">500+</span><span>Events Delivered</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">98%</span><span>Happy Clients</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">40+</span><span>Trusted Vendors</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="services">
+      <div class="container">
+        <div class="section-header">
+          <h2>Our Services</h2>
+          <p>Everything you need for a seamless, beautiful event.</p>
+        </div>
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">💍</div>
+            <h3>Wedding Planning</h3>
+            <p>
+              Full planning, venue styling, floral design and day-of
+              coordination for your big day.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🎂</div>
+            <h3>Birthday Parties</h3>
+            <p>
+              Themed decorations, cakes, entertainment and setups for kids and
+              adults alike.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">💼</div>
+            <h3>Corporate Events</h3>
+            <p>
+              Conferences, product launches, award nights and end-of-year
+              parties done professionally.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🎈</div>
+            <h3>Decoration &amp; Styling</h3>
+            <p>
+              Balloon art, backdrops, table settings, lighting and floral
+              arrangements.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🍽️</div>
+            <h3>Catering Coordination</h3>
+            <p>
+              We work with trusted caterers to create menus that suit your
+              guests and budget.
+            </p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">🎶</div>
+            <h3>Entertainment</h3>
+            <p>
+              DJs, live bands, MCs, photographers and videographers to complete
+              your event.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <h2>Past Events Gallery</h2>
+          <p>A glimpse of some of the celebrations we've brought to life.</p>
+        </div>
+        <div class="gallery-filters">
+          <button class="filter-btn active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="wedding">Weddings</button>
+          <button class="filter-btn" data-filter="birthday">Birthdays</button>
+          <button class="filter-btn" data-filter="corporate">Corporate</button>
+        </div>
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-category="wedding">
+            <div class="gallery-img g1"></div>
+            <figcaption>
+              <h4>Garden Wedding</h4>
+              <span>Okafor &amp; Adeyemi · 250 guests</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="birthday">
+            <div class="gallery-img g2"></div>
+            <figcaption>
+              <h4>Princess 7th Birthday</h4>
+              <span>Pink &amp; gold theme</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="corporate">
+            <div class="gallery-img g3"></div>
+            <figcaption>
+              <h4>Tech Product Launch</h4>
+              <span>400 attendees</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="wedding">
+            <div class="gallery-img g4"></div>
+            <figcaption>
+              <h4>Classic White Wedding</h4>
+              <span>Ballroom reception</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="corporate">
+            <div class="gallery-img g5"></div>
+            <figcaption>
+              <h4>Annual Awards Gala</h4>
+              <span>Black-tie dinner</span>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-category="birthday">
+            <div class="gallery-img g6"></div>
+            <figcaption>
+              <h4>40th Birthday Soirée</h4>
+              <span>Rooftop party</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt-bg" id="packages">
+      <div class="container">
+        <div class="section-header">
+          <h2>Packages &amp; Pricing</h2>
+          <p>
+            Choose a package that suits your event, or ask us for a custom
+            quote.
+          </p>
+        </div>
+        <div class="packages-grid">
+          <div class="package-card">
+            <h3>Basic</h3>
+            <p class="price">$499<span> / event</span></p>
+            <p class="package-desc">
+              Perfect for small gatherings and intimate parties.
+            </p>
+            <ul>
+              <li>Up to 50 guests</li>
+              <li>Theme consultation</li>
+              <li>Basic decoration setup</li>
+              <li>Table &amp; chair styling</li>
+              <li>4 hours of coordination</li>
+            </ul>
+            <a href="#contact" class="btn btn-outline-dark" data-package="Basic"
+              >Choose Basic</a
+            >
+          </div>
+          <div class="package-card featured">
+            <span class="badge">Most Popular</span>
+            <h3>Premium</h3>
+            <p class="price">$1,499<span> / event</span></p>
+            <p class="package-desc">
+              Ideal for birthdays, engagements and mid-size events.
+            </p>
+            <ul>
+              <li>Up to 150 guests</li>
+              <li>Full event planning</li>
+              <li>Custom decor &amp; backdrop</li>
+              <li>Floral arrangements</li>
+              <li>Vendor coordination</li>
+              <li>Full-day coordination</li>
+            </ul>
+            <a href="#contact" class="btn" data-package="Premium"
+              >Choose Premium</a
+            >
+          </div>
+          <div class="package-card">
+            <h3>Luxury</h3>
+            <p class="price">$3,999<span> / event</span></p>
+            <p class="package-desc">
+              The complete experience for weddings and galas.
+            </p>
+            <ul>
+              <li>Unlimited guests</li>
+              <li>Dedicated event manager</li>
+              <li>Luxury decor &amp; lighting</li>
+              <li>Catering &amp; entertainment booking</li>
+              <li>Photography &amp; videography</li>
+              <li>Rehearsal &amp; day-of team</li>
+            </ul>
+            <a
+              href="#contact"
+              class="btn btn-outline-dark"
+              data-package="Luxury"
+              >Choose Luxury</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-header light">
+          <h2>What Our Clients Say</h2>
+          <p>Real words from people who celebrated with us.</p>
+        </div>
+
+        <div class="slider">
+          <button
+            class="slider-btn prev"
+            id="prevBtn"
+            aria-label="Previous testimonial"
+          >
+            &#10094;
+          </button>
+
+          <div class="slides">
+            <div class="slide active">
+              <p class="quote">
+                "Aurora Events made our wedding day absolutely magical. Every
+                detail, from the flowers to the lighting, was exactly what we
+                imagined. We didn't have to worry about a thing!"
+              </p>
+              <h4>Chioma &amp; David</h4>
+              <span class="stars">★★★★★</span>
+              <span class="event-type">Wedding</span>
+            </div>
+            <div class="slide">
+              <p class="quote">
+                "My daughter's 7th birthday was a dream come true. The princess
+                theme decorations were stunning and the kids had the best time.
+                Highly recommend!"
+              </p>
+              <h4>Sarah Johnson</h4>
+              <span class="stars">★★★★★</span>
+              <span class="event-type">Birthday Party</span>
+            </div>
+            <div class="slide">
+              <p class="quote">
+                "Our product launch was flawless. The team was professional,
+                punctual and handled 400 guests with ease. We'll be booking them
+                again next year."
+              </p>
+              <h4>Michael Bello, TechNova Ltd</h4>
+              <span class="stars">★★★★★</span>
+              <span class="event-type">Corporate Event</span>
+            </div>
+            <div class="slide">
+              <p class="quote">
+                "They planned my parents' 30th anniversary on short notice and
+                it was beautiful. Great communication and amazing value for
+                money."
+              </p>
+              <h4>Amaka Nwosu</h4>
+              <span class="stars">★★★★★</span>
+              <span class="event-type">Anniversary</span>
+            </div>
+          </div>
+
+          <button
+            class="slider-btn next"
+            id="nextBtn"
+            aria-label="Next testimonial"
+          >
+            &#10095;
+          </button>
+        </div>
+
+        <div class="dots" id="dots"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-wrapper">
+        <div class="contact-info">
+          <h2>Plan Your Event With Us</h2>
+          <p>
+            Tell us about your event and we'll get back to you within 24 hours
+            with ideas and a quote.
+          </p>
+          <ul>
+            <li><strong>📍 Address:</strong> 12 Celebration Avenue, Lagos</li>
+            <li><strong>📞 Phone:</strong> +234 800 123 4567</li>
+            <li><strong>✉️ Email:</strong> hello@auroraevents.com</li>
+            <li><strong>🕒 Hours:</strong> Mon – Sat, 9am – 6pm</li>
+          </ul>
+        </div>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <h3>Booking Enquiry</h3>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full Name *</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Your name"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone</label>
+              <input type="tel" id="phone" name="phone" placeholder="+234..." />
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Event Date *</label>
+              <input type="date" id="eventDate" name="eventDate" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="eventType">Event Type *</label>
+              <select id="eventType" name="eventType" required>
+                <option value="">Select event type</option>
+                <option>Wedding</option>
+                <option>Birthday</option>
+                <option>Corporate Event</option>
+                <option>Anniversary</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="package">Package</label>
+              <select id="package" name="package">
+                <option value="">Not sure yet</option>
+                <option>Basic</option>
+                <option>Premium</option>
+                <option>Luxury</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="guests">Estimated Guests</label>
+            <input
+              type="number"
+              id="guests"
+              name="guests"
+              min="1"
+              placeholder="e.g. 100"
+            />
+          </div>
+          <div class="form-group">
+            <label for="message">Tell us about your event</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Theme, venue, special requests..."
+            ></textarea>
+          </div>
+          <button type="submit" class="btn btn-full">Send Enquiry</button>
+          <p class="form-message" id="formMessage"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <a href="#home" class="logo">Aurora<span>Events</span></a>
+        <p>
+          &copy; <span id="year"></span> Aurora Events. All rights reserved.
+        </p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">Instagram</a>
+          <a href="#" aria-label="Facebook">Facebook</a>
+          <a href="#" aria-label="TikTok">TikTok</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="storage.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
